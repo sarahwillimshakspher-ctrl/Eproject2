@@ -1,0 +1,698 @@
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: white;
+    margin: 0;
+    padding: 0;
+  }
+
+ 
+ 
+  .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background-color: #9caec2;
+  }
+  
+  .logo {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: #00BFFF;
+  }
+  
+  .nav-links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+  }
+  
+  .nav-links a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+  }
+  
+  .nav-links a:hover {
+    color: #00BFFF;
+  }
+  
+  .auth-buttons {
+    display: flex;
+    gap: 10px;
+  }
+  
+  .btn {
+    border: none;
+    padding: 8px 16px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+  }
+  
+  .signin {
+    background-color: transparent;
+    border: 2px solid #00BFFF;
+    color: #00BFFF;
+  }
+  
+  .signin:hover {
+    background-color: #00BFFF;
+    color: #001F3F;
+  }
+  
+  .login {
+    background-color: #00BFFF;
+    color: #001F3F;
+  }
+  
+  .login:hover {
+    background-color: #0099CC;
+  }
+  
+ 
+  .welcome {
+    text-align: center;
+    padding: 80px 20px;
+    bottom: 20px;
+   background-color: #00BFFF;
+  }
+  
+  .welcome h1 {
+    color: #ffffff;
+    font-size: 2.5em;
+    font-family: 'Times New Roman', Times, serif;
+  }
+  
+  .welcome p {
+    color: #042454;
+    font-size: 1.2em;
+    max-width: 600px;
+    margin: 10px auto;
+    font-family: 'Times New Roman', Times, serif;
+  }
+
+
+  /* Intro Card Section */
+.intro-card {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    padding: 60px 50px;
+    flex-wrap: wrap;
+    text-align: left;
+   
+  }
+  
+  /* Image Section */
+  .intro-image img {
+    width: 420px;
+    height: auto;
+    border-radius: 15px;
+    box-shadow: 0 0 25px rgba(0, 191, 255, 0.4);
+    transition: transform 0.3s, box-shadow 0.3s;
+  }
+  
+  .intro-image img:hover {
+    transform: scale(1.03);
+    box-shadow: 0 0 35px rgba(0, 191, 255, 0.6);
+  }
+  
+  /* Text Section */
+  .intro-text {
+    max-width: 600px;
+    font-family: 'Times New Roman', Times, serif;
+  }
+  
+  .intro-text h2 {
+    color: #ffffff;
+    font-size: 2em;
+    margin-bottom: 15px;
+  }
+  
+  .intro-text p {
+    color: #ffffff;
+    line-height: 1.7;
+    font-size: 1.05em;
+  }
+  
+  /* Responsive Design */
+  @media (max-width: 900px) {
+    .intro-card {
+      flex-direction: column;
+      text-align: center;
+    }
+  
+    .intro-image img {
+      width: 90%;
+    }
+  
+    .intro-text {
+      text-align: center;
+    }
+  }
+  
+
+
+.about {
+    text-align: center;
+    padding: 60px 20px;
+    color: #06346c;
+  }
+  
+  .about img {
+    width: 70%;
+    max-width: 700px;
+    border-radius: 15px;
+    display: block;
+    margin: 0 auto 20px;
+    box-shadow: 0 0 20px rgba(0, 191, 255, 0.3);
+  }
+  
+  .about h2 {
+    color: #ffffff;
+    font-size: 2em;
+    margin-bottom: 15px;
+    font-family: 'Times New Roman', Times, serif;
+  }
+  
+  .about p {
+    max-width: 900px;
+    margin: 0 auto;
+    line-height: 1.8;
+    font-size: 1.05em;
+    color: #ffffff;
+    font-family: 'Times New Roman', Times, serif;
+  }
+  
+
+  
+.aquarium-section {
+    text-align: center;
+    padding: 60px 20px;
+   font-family: 'Times New Roman', Times, serif;
+  }
+  
+  .aquarium-section h2 {
+    color: #031e45;
+    font-size: 2em;
+    margin-bottom: 40px;
+    letter-spacing: 1px;
+   
+  }
+  
+  .card-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    max-width: 1100px;
+    margin: auto;
+  }
+  
+  .card {
+    background-color: #102a6e;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    transition: transform 0.3s, box-shadow 0.3s;
+  }
+  
+  .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.4);
+  }
+  
+  .card h3 {
+    color: #2068cd;
+    margin-bottom: 10px;
+    font-size: 1.2em;
+  }
+  
+  .card p {
+    color: #8496ed;
+    font-size: 14px;
+    line-height: 1.5;
+  }
+  
+  
+ 
+  .footer {
+    background-color: #001A33;
+    padding: 40px 20px 10px;
+  }
+  
+  .footer-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 30px;
+    margin-bottom: 30px;
+  }
+  
+  .footer-about p {
+    color: #c8e0ff;
+    font-size: 0.95em;
+  }
+  
+  .footer h3 {
+    color: #00BFFF;
+    margin-bottom: 10px;
+  }
+  
+  .footer-links ul {
+    list-style: none;
+    padding: 0;
+  }
+  
+  .footer-links a {
+    text-decoration: none;
+    color: #c8e0ff;
+    display: block;
+    margin-bottom: 5px;
+    transition: 0.3s;
+  }
+  
+  .footer-links a:hover {
+    color: #00BFFF;
+  }
+  
+  .footer-contact p {
+    color: #c8e0ff;
+    margin: 5px 0;
+  }
+  
+  .footer-subscribe input {
+    width: 100%;
+    padding: 8px;
+    border: none;
+    border-radius: 5px;
+    margin-bottom: 10px;
+  }
+  
+  .footer-subscribe button {
+    background-color: #00BFFF;
+    color: #001F3F;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+  }
+  
+  .footer-subscribe button:hover {
+    background-color: #0099CC;
+  }
+  
+  .footer-bottom {
+    text-align: center;
+    border-top: 1px solid #003366;
+    padding-top: 10px;
+    font-size: 0.9em;
+    color: #99b3ff;
+  }
+  body {
+    font-family: 'Poppins', sans-serif;
+    color: white;
+    margin: 0;
+    padding: 0;
+  }
+  
+  /* Navbar */
+  .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background-color: #001F3F;
+  }
+  
+  .logo {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: #00BFFF;
+  }
+  
+  .nav-links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+  }
+  
+  .nav-links a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+  }
+  
+  .nav-links a:hover,
+  .nav-links .active {
+    color: #00BFFF;
+  }
+  
+  .auth-buttons {
+    display: flex;
+    gap: 10px;
+  }
+  
+  .btn {
+    border: none;
+    padding: 8px 16px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+  }
+  
+  .signin {
+    background: transparent;
+    border: 2px solid #00BFFF;
+    color: #00BFFF;
+  }
+  
+  .signin:hover {
+    background: #00BFFF;
+    color: #001F3F;
+  }
+  
+  .login {
+    background: #00BFFF;
+    color: #001F3F;
+  }
+  
+  .login:hover {
+    background: #0099CC;
+  }
+  
+  /* Contact Section */
+  .contact-section {
+    padding: 60px 40px;
+    text-align: center;
+  }
+  
+  .contact-section h1 {
+    color: #060349;
+    font-size: 2.5em;
+  }
+  
+  .contact-intro {
+    max-width: 700px;
+    margin: 10px auto 40px;
+    color: #d9dae7;
+    font-size: 1.05em;
+    line-height: 1.6;
+  }
+  
+  .contact-container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 50px;
+  }
+  
+  /* Contact Form */
+  .contact-form {
+    background-color: #001F3F;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 0 25px rgba(0, 191, 255, 0.3);
+    width: 380px;
+    text-align: left;
+  }
+  
+  .contact-form h2 {
+    color: #eeeff3;
+    margin-bottom: 20px;
+  }
+  
+  .contact-form label {
+    display: block;
+    margin-bottom: 8px;
+    color: #58a7ed;
+    font-weight: 500;
+  }
+  
+  .contact-form input,
+  .contact-form textarea {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    margin-bottom: 15px;
+    background: #002b5c;
+    color: white;
+    font-size: 1em;
+  }
+  
+  .contact-form input:focus,
+  .contact-form textarea:focus {
+    outline: 2px solid #00BFFF;
+  }
+  
+  .btn-submit {
+    width: 100%;
+    background-color: #00BFFF;
+    color: #001F3F;
+    border: none;
+    padding: 10px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  .btn-submit:hover {
+    background-color: #0099CC;
+  }
+  
+  /* Contact Info */
+  .contact-info {
+    text-align: center;
+    max-width: 400px;
+  }
+  
+  .contact-info img {
+    width: 100%;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(5, 164, 218, 0.3);
+    margin-bottom: 20px;
+  }
+  
+  .contact-info h2 {
+    color: #ffffff;
+    margin-bottom: 10px;
+  }
+  
+  .contact-info p {
+    color: #0a0241;
+    margin: 8px 0;
+  }
+  
+  /* Footer */
+  .footer {
+    background-color: #001A33;
+    padding: 40px 20px 10px;
+    margin-top: 60px;
+  }
+  
+  .footer-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 30px;
+    margin-bottom: 30px;
+  }
+  
+  .footer h3 {
+    color: #00BFFF;
+  }
+  
+  .footer a {
+    color: #c8e0ff;
+    text-decoration: none;
+  }
+  
+  .footer a:hover {
+    color: #00BFFF;
+  }
+  
+  .footer p {
+    color: #c8e0ff;
+    font-size: 0.95em;
+  }
+  
+  .footer-subscribe input {
+    width: 100%;
+    padding: 8px;
+    border-radius: 5px;
+    border: none;
+    margin-bottom: 10px;
+  }
+  
+  .footer-subscribe button {
+    background: #00BFFF;
+    color: #001F3F;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+  }
+  
+  .footer-subscribe button:hover {
+    background: #0099CC;
+  }
+  
+  .footer-bottom {
+    text-align: center;
+    border-top: 1px solid #003366;
+    padding-top: 10px;
+    color: #99b3ff;
+    font-size: 0.9em;
+  }
+
+  :root{
+    --royal-blue: #04104d; /* main theme color */
+    --royal-blue-dark: #050f52;
+    --radius: 16px;
+  }
+  
+  :root {
+    --royal-blue: #0c26a8;
+  }
+  
+  /* No background color for the page */
+  body {
+    margin: 0;
+    padding: 0;
+    background: transparent;
+    font-family: 'Times New Roman', Times, serif;
+   
+  }
+  
+  /* Container to hold the 3 divs */
+  .event-container {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 20px;
+    padding: 40px;
+    flex-wrap: wrap; /* makes it responsive */
+  }
+  
+  /* Individual event boxes */
+  .event-box {
+    flex: 1 1 300px; /* medium width, responsive */
+    border: 3px solid var(--royal-blue);
+    border-radius: 15px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 6px 15px rgba(43, 77, 245, 0.15);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    background-color: #03174f8b;
+  }
+  
+  /* Hover effect */
+  .event-box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(3, 16, 84, 0.119);
+  }
+  
+  /* Headings and text */
+  .event-box h2 {
+    color: var(--royal-blue);
+    margin-bottom: 10px;
+    font-size: 1.6rem;
+  }
+  
+  .event-box p {
+    color: #10045b;
+    font-size: 1rem;
+  }
+
+  :root {
+    --royal-blue: #04135b;
+    --royal-blue-dark: #060f4c;
+  }
+  
+  body {
+    margin: 0;
+    padding: 0;
+    background: transparent;
+    font-family: Arial, sans-serif;
+  }
+  
+  /* Form container */
+  .ticket-form-container {
+    max-width: 500px;
+    margin: 60px auto;
+    padding: 30px 40px;
+    border: 3px solid var(--royal-blue);
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(43, 77, 245, 0.15);
+    text-align: center;
+  }
+  
+  /* Title */
+  .ticket-form-container h2 {
+    color: var(--royal-blue);
+    margin-bottom: 25px;
+    font-size: 1.8rem;
+  }
+  
+  /* Form layout */
+  .ticket-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    text-align: left;
+  }
+  
+  /* Labels */
+  .ticket-form label {
+    color: var(--royal-blue-dark);
+    font-weight: 600;
+    font-size: 0.95rem;
+  }
+  
+  /* Inputs and select */
+  .ticket-form input,
+  .ticket-form select {
+    padding: 10px 12px;
+    border: 2px solid var(--royal-blue);
+    border-radius: 8px;
+    font-size: 1rem;
+    outline: none;
+    background: transparent;
+    color: #333;
+  }
+  
+  .ticket-form input:focus,
+  .ticket-form select:focus {
+    border-color: var(--royal-blue-dark);
+    box-shadow: 0 0 5px rgba(43, 77, 245, 0.3);
+  }
+  
+  /* Button */
+  .ticket-form button {
+    background: var(--royal-blue);
+    color: white;
+    border: none;
+    padding: 12px;
+    font-size: 1rem;
+    font-weight: 600;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.2s ease;
+  }
+  
+  .ticket-form button:hover {
+    background: var(--royal-blue-dark);
+    transform: translateY(-2px);
+  }
+
+  
+  
+  
